@@ -39,9 +39,15 @@ The project demonstrates core operating system concepts including process creati
 ## How to Run
 ./myshell
 
+---
+## Sample Commands
+ls
+pwd
+cd /home/user
+ls | grep txt
+cat input.txt > output.txt
+sleep 10 &
 
 ---
-
-## How to Compile
 ```bash
 gcc myshell.c -o myshell

@@ -36,6 +36,12 @@ The project demonstrates core operating system concepts including process creati
 
 ---
 
+## How to Run
+./myshell
+
+
+---
+
 ## How to Compile
 ```bash
 gcc myshell.c -o myshell
